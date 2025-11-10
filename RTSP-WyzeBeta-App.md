@@ -1,4 +1,4 @@
-## ⚠️ RTSP Requires Additional WyzeBeta App Download
+# ⚠️ RTSP Requires extra WyzeBeta App Download
 # iOS WyzeBeta
 * iOS WyzeBeta App Download - Must open link on Safari browser
 * `itms-services://?action=download-manifest&url=https:/wyze-beta.s3.us-west-2.amazonaws.com/manifest.plist`
